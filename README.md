@@ -1,40 +1,38 @@
-Hey there 👋
+Hey there,
 
-I'm Zain, a software and AI engineer based in Islamabad, pursuing bachelors in Computer Science from NUST (Islamabad)
+I'm Zain, a software and AI engineer based in Islamabad, pursuing a Bachelor's in Computer Science from NUST (Islamabad).
 
-I mostly work on Full Stack, Agentic AI and Multimodal RAG pipelines—using React, FastAPI, Langchain, Langgraph, Supabase and Pinecone to build autonomous systems that actually solve problems.
+I build agentic AI systems and multimodal RAG pipelines — using React, FastAPI, LangChain, LangGraph, Supabase, and Pinecone — that turn research-grade ideas into production-ready software solving real problems, from autonomous greenhouse control to voice-based security.
 
-I’m currently a third year student at NUST, where I focus on bridging the gap between high-level AI research and production-ready software. I'm obsessed with moving beyond notebooks and building scalable infrastructure that can handle messy, real-world data.
+I'm currently a Research Assistant at TUKL-NUST R&D Center, where I bridge high-level AI research and deployable systems: physics-informed simulation, multi-agent climate control, and rigorous evaluation frameworks (Ragas, DeepEval), backed by a first-author paper submitted to FIT 2026 (IEEE).
 
 Everything you see here is built from the ground up, with a focus on logic integrity and high-fidelity data extraction.
 
---------------------------------------------------------------------------------------------------------------------------------------------------------------------
-Tools & Tech
+---
 
-AI & Agents: CrewAI, LangChain, n8n, MCPs, Langgraph
+### Tools & Tech
 
-Backend & DB: Python, FastAPI, Pinecone (Vector DB), Supabase
+**AI & Agents:** LangChain, LangGraph, CrewAI, Claude MCP, OpenAI API, RAG
+**AI Security & Evaluation:** Deepfake/Anti-Spoofing Detection, Speaker Verification (ECAPA-TDNN), Ragas, DeepEval
+**ML & Data:** XGBoost, Hugging Face, SpeechBrain, Pinecone (Vector DB), FAISS
+**Backend & DB:** Python, FastAPI, Supabase, PostgreSQL
+**Automation:** n8n, Playwright, Webhooks, Cron/Event Triggers
+**Frontend:** React, TypeScript, Tailwind CSS
+**Design:** Figma for architecting UX and system workflows
 
-Frontend: React, TypeScript, Tailwind CSS
+---
 
-Design: Figma for architecting UX and system workflows
+### Current Focus
 
---------------------------------------------------------------------------------------------------------------------------------------------------------------------
-Current Focus
+Architecting a multi-agent LangGraph system (diagnostic, guardrail, and control agents on GPT-4o-mini) for autonomous greenhouse climate control — validated with Ragas faithfulness scoring, DeepEval hardware-safety checks, and closed-loop digital-twin simulation against the Wageningen UR Autonomous Greenhouse Challenge standards.
 
-Building an enterprise-grade AI Monitoring & Evaluation platform for NGOs, automating strategic audits through multi-agent orchestration.
+---
 
-<!--
-**ZainAbid-1/ZainAbid-1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Recent Projects
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎤 **[Voice-Based Multi-Factor Authentication](https://github.com/Shayan-Zain-Devs/Voice-Based-MultiFactor-Authentication)** — 4-gate AI security pipeline combining liveness detection, transformer-based deepfake detection, and ECAPA-TDNN speaker verification.
+- 📚 **[Voice-Based AI Learning Assistant](https://github.com/Shayan-Zain-Devs/Voice-AI-Learning-Assistant)** — self-correcting n8n agentic tutor with an MCP server for textbook retrieval (pgvector) and quiz-score logging.
+- ⚽ **[FIFA WC26 Simulator](https://github.com/ZainAbid-1/fifa)** — Monte Carlo World Cup 2026 simulator (10,000+ tournament runs) using XGBoost outcome/goals models, host-advantage and altitude/fatigue modeling — [Live Demo](https://fifa-sigma-eight.vercel.app/)
+- 🌱 **[Result-Based Framework (RBF) for NGOs](https://github.com/ZainAbid-1/RBF)** — autonomous root-cause analysis agent generating hierarchical Problem/Objective trees for NGO M&E.
+- 🎓 **[AlphaLo](https://github.com/ZainAbid-1/AlphaLo)** — Gemini-powered exam-prep agent converting past papers into structured mock exams.
+- 💬 **[NUST FAQ Chatbot](https://github.com/ZainAbid-1/NUST-FAQ_BOT)** — hybrid FAISS + BM25 retrieval with local GGUF inference for low-latency, on-device Q&A.
