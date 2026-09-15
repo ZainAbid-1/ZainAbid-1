@@ -4,7 +4,7 @@ I'm Zain, a software and AI engineer based in Islamabad, pursuing a Bachelor's i
 
 I build agentic AI systems and multimodal RAG pipelines — using React, FastAPI, LangChain, LangGraph, Supabase, and Pinecone — that turn research-grade ideas into production-ready software solving real problems, from autonomous greenhouse control to voice-based security.
 
-I'm currently a Research Assistant at TUKL-NUST R&D Center, where I bridge high-level AI research and deployable systems: physics-informed simulation, multi-agent climate control, and rigorous evaluation frameworks (Ragas, DeepEval), backed by a first-author paper submitted to FIT 2026 (IEEE).
+I'm currently a Research Assistant at TUKL-NUST R&D Center, where I bridge high-level AI research and deployable systems: physics-informed simulation, multi-agent climate control, and rigorous evaluation frameworks (Ragas, DeepEval), backed by a first-author paper submitted (decision pending) to FIT 2026 (IEEE).
 
 Everything you see here is built from the ground up, with a focus on logic integrity and high-fidelity data extraction.
 
